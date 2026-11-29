@@ -1,14 +1,14 @@
 <h1 align="center">Hi, I'm Muhammed Usama 👋</h1>
 
 <p align="center">
-  Junior Back-End Developer | Laravel & RESTful APIs | Cairo, Egypt 🇪🇬
+  Junior Back-End Developer | Laravel | Cairo, Egypt 🇪🇬
 </p>
 
 <p align="center">
   <a href="mailto:Muhammedusamaa1@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://linkedin.com/in/muhammadusamaa">
+  <a href="www.linkedin.com/in/muhammedusamaa">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://github.com/MuhammedUsamaa1">
