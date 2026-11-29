@@ -82,6 +82,8 @@ Back-End Developer specializing in Laravel and PHP, with practical experience bu
 ●	Followed MVC pattern with clean separation of concerns and reusable components.
 
 🏦 Bank Management System | C++ · OOP
+
+
 ●	Built a C++ console application simulating a banking system; supports account creation, deposits, withdrawals, and balance tracking with input validation.
 
 
