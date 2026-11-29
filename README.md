@@ -20,7 +20,7 @@
 
 ### 🧑‍💻 About me
 
-Computer Science graduate (2025) with hands-on training in back-end web development using PHP, Laravel, and MySQL. Practiced building RESTful APIs, implementing JWT authentication and role-based access control, and developing e-commerce features as part of a training project. Familiar with Git, Docker, GitHub Actions, MongoDB, and cloud platforms. Seeking a junior back-end developer opportunity to strengthen practical skills and contribute to a development team.
+Back-End Developer specializing in Laravel and PHP, with practical experience building RESTful APIs, implementing JWT authentication and role-based access control. Proficient in MySQL, Git, Postman, and Docker.
 
 ---
 
@@ -56,7 +56,6 @@ Computer Science graduate (2025) with hands-on training in back-end web developm
 
 **Other Languages**
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
@@ -67,11 +66,11 @@ Computer Science graduate (2025) with hands-on training in back-end web developm
 
 **Back-End Development Intern — Route Academy** *(Oct 2024 – Mar 2025)*
 
-- Completed back-end development training focused on Laravel and MySQL
-- Worked on an e-commerce back-end training project covering products, users, orders, cart, checkout, and order tracking
-- Practiced designing RESTful API endpoints and testing them with Postman
-- Worked with JWT authentication, role-based access control (RBAC), and database queries
-- Used Git and GitHub for version control and collaboration
+●	Designed and built RESTful API endpoints using Laravel; integrated JWT authentication and role-based access control (RBAC).
+●	Developed a full e-commerce back-end: products, users, orders, cart, checkout, and order tracking.
+●	Designed database schemas and wrote optimized MySQL queries for relational data management.
+●	Used Postman for API testing and Git/GitHub for version control.
+●	Applied MVC architecture and OOP principles throughout all project work.
 
 ---
 
@@ -79,7 +78,12 @@ Computer Science graduate (2025) with hands-on training in back-end web developm
 
 **🛒 E-commerce Platform** | Laravel · MySQL · JWT
 
-Training project for an online store with authentication, role-based permissions, shopping cart, checkout, and order tracking.
+●	Built a full back-end with RESTful APIs covering products, users, orders, cart, checkout, and order tracking.
+●	Followed MVC pattern with clean separation of concerns and reusable components.
+
+**🏦 Bank Management System | C++ · OOP
+●	Built a C++ console application simulating a banking system; supports account creation, deposits, withdrawals, and balance tracking with input validation.
+
 
 ---
 
