@@ -32,23 +32,23 @@ Back-End Developer specializing in Laravel and PHP, with practical experience bu
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-009688?style=flat)
 ![JWT](https://img.shields.io/badge/JWT-000000?style=flat&logo=jsonwebtokens&logoColor=white)
+![RBAC](https://img.shields.io/badge/RBAC-6A0DAD?style=flat)
 ![OOP](https://img.shields.io/badge/OOP-MVC-blue?style=flat)
+![Auth](https://img.shields.io/badge/Authentication_&_Validation-4CAF50?style=flat)
 
 **Databases**
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![MSSQL](https://img.shields.io/badge/SQL_Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
+![Joins](https://img.shields.io/badge/Joins-Indexing-orange?style=flat)
+![Query Optimization](https://img.shields.io/badge/Query_Optimization-blue?style=flat)
 
-**DevOps & Cloud**
+**DevOps & Tools**
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonaws&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
-
-**Tools**
-
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat&logo=postman&logoColor=white)
@@ -58,6 +58,7 @@ Back-End Developer specializing in Laravel and PHP, with practical experience bu
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 
 ---
@@ -66,26 +67,24 @@ Back-End Developer specializing in Laravel and PHP, with practical experience bu
 
 **Back-End Development Intern — Route Academy** *(Oct 2024 – Mar 2025)*
 
-●	Designed and built RESTful API endpoints using Laravel; integrated JWT authentication and role-based access control (RBAC).
-●	Developed a full e-commerce back-end: products, users, orders, cart, checkout, and order tracking.
-●	Designed database schemas and wrote optimized MySQL queries for relational data management.
-●	Used Postman for API testing and Git/GitHub for version control.
-●	Applied MVC architecture and OOP principles throughout all project work.
+- Designed and built RESTful API endpoints using Laravel; integrated JWT authentication and role-based access control (RBAC).
+- Developed a full e-commerce back-end: products, users, orders, cart, checkout, and order tracking.
+- Designed database schemas and wrote optimized MySQL queries for relational data management.
+- Used Postman for API testing and Git/GitHub for version control.
+- Applied MVC architecture and OOP principles throughout all project work.
 
 ---
 
 ### 🚀 Projects
 
-**🛒 E-commerce Platform** | Laravel · MySQL · JWT
+**🛒 E-Commerce Platform** | Laravel · MySQL · JWT
 
-●	Built a full back-end with RESTful APIs covering products, users, orders, cart, checkout, and order tracking.
-●	Followed MVC pattern with clean separation of concerns and reusable components.
+- Built a full back-end with RESTful APIs covering products, users, orders, cart, checkout, and order tracking.
+- Followed MVC pattern with clean separation of concerns and reusable components.
 
-🏦 Bank Management System | C++ · OOP
+**🏦 Bank Management System** | C++ · OOP
 
-
-●	Built a C++ console application simulating a banking system; supports account creation, deposits, withdrawals, and balance tracking with input validation.
-
+- Built a C++ console application simulating a banking system; supports account creation, deposits, withdrawals, and balance tracking with input validation.
 
 ---
 
